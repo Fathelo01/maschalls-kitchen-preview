@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- DRAFT: remove this line once the owner approves, so search engines can list the site -->
+<meta name="robots" content="noindex">
+<title>Maschall's Kitchen | Halal Afghan Food in Jacksonville, FL</title>
+<meta name="description" content="Halal Afghan cooking and catering at 3733 Southside Blvd, Jacksonville. Kabuli pulao, mantu, kabobs, bolani and fresh Afghan bread.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Maschall's Kitchen Halal Afghan Cuisine and Catering","servesCuisine":["Afghan","Halal"],"priceRange":"$$","telephone":"+1-904-415-2084",
+"address":{"@type":"PostalAddress","streetAddress":"3733 Southside Blvd, Unit 2","addressLocality":"Jacksonville","addressRegion":"FL","postalCode":"32216","addressCountry":"US"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"21:00"}]}
+</script>
+<style>
+:root{
+  --lapis:#14275c; --lapis-deep:#0c1a42; --saffron:#e8a220; --pom:#9d2235;
+  --cream:#fbf6ec; --paper:#fffdf8; --ink:#231c17; --muted:#6b5f55; --line:#e6dac4;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--cream);color:var(--ink);font:17px/1.6 var(--sans)}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);color:var(--lapis)}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pom);font-weight:700;margin-bottom:8px}
+section{padding:76px 0}
+
+header{position:sticky;top:0;z-index:10;background:var(--lapis-deep);color:var(--cream)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font:700 1.3rem var(--serif);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--saffron)}
+nav{display:flex;gap:26px;align-items:center;font-size:.95rem}
+nav a{text-decoration:none}
+nav a:hover{color:var(--saffron)}
+@media (max-width:640px){nav a:not(.btn){display:none}}
+
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--saffron);color:var(--lapis-deep)}
+nav .btn-gold:hover{color:var(--lapis-deep)}
+.btn-line{border-color:currentColor}
+nav .btn{padding:7px 18px;white-space:nowrap}
+
+.hero{background:var(--lapis);color:var(--cream);position:relative;overflow:hidden;padding:84px 0 96px}
+.hero::before{content:"";position:absolute;inset:0;opacity:.13;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' stroke='%23e8a220' stroke-width='1.4'%3E%3Cpath d='M40 6 50 30 74 40 50 50 40 74 30 50 6 40 30 30Z'/%3E%3Cpath d='M16 16h48v48H16z'/%3E%3Cpath d='M0 0l16 16M80 0 64 16M0 80l16-16M80 80 64 64'/%3E%3C/svg%3E")}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,6.4vw,4.4rem);margin-bottom:18px}
+.hero h1 em{color:var(--saffron);font-style:italic}
+.hero p.lead{font-size:1.2rem;max-width:34em;opacity:.92;margin-bottom:30px}
+.hero .eyebrow{color:var(--saffron)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.card{background:var(--paper);color:var(--ink);border-radius:180px 180px 18px 18px;padding:56px 30px 30px;text-align:center;border:6px solid var(--saffron)}
+.card .score{font:700 3.6rem var(--serif);color:var(--lapis);line-height:1}
+.card .stars{color:var(--saffron);letter-spacing:4px;font-size:1.2rem}
+.card hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+#status{font-weight:700}
+#status.open{color:#1d6b3a}
+#status.closed{color:var(--pom)}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}.card{max-width:360px;width:100%;margin:0 auto}}
+
+.favs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.fav{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--pom);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.fav h3{font-size:1.4rem;color:var(--lapis);margin-bottom:6px}
+.fav p{color:var(--muted);flex:1}
+.fav b{margin-top:14px;font-family:var(--serif);font-size:1.15rem;color:var(--pom)}
+@media (max-width:820px){.favs{grid-template-columns:1fr}}
+
+#menu{background:var(--paper);border-block:1px solid var(--line)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{border:1px solid var(--line);background:var(--cream);border-radius:999px;padding:6px 14px;font-size:.88rem;text-decoration:none}
+.jump a:hover{border-color:var(--saffron)}
+.menu-cols{columns:2;column-gap:56px;margin-top:40px}
+@media (max-width:760px){.menu-cols{columns:1}}
+.group{margin-bottom:38px}
+.group h3{font-size:1.45rem;color:var(--pom);border-bottom:2px solid var(--saffron);padding-bottom:6px;margin-bottom:6px;break-after:avoid}
+.group ul{list-style:none}
+.group li{padding:11px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+.row{display:flex;justify-content:space-between;gap:16px;font-weight:600}
+.row span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.group small{display:block;color:var(--muted);font-size:.9rem;line-height:1.45}
+.fine{color:var(--muted);font-size:.9rem}
+
+#catering{background:var(--pom);color:var(--cream)}
+#catering h2{color:var(--cream)}
+#catering .eyebrow{color:var(--saffron)}
+.packs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:34px 0}
+.pack{border:1px solid rgba(251,246,236,.35);border-radius:14px;padding:22px}
+.pack b{display:block;font:700 2rem var(--serif);color:var(--saffron)}
+.pack h3{font-size:1.15rem;margin:6px 0}
+.pack p{font-size:.92rem;opacity:.9}
+@media (max-width:900px){.packs{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.packs{grid-template-columns:1fr}}
+
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:30px}
+@media (max-width:760px){.visit{grid-template-columns:1fr}}
+address{font-style:normal;font:700 1.5rem/1.4 var(--serif);margin-bottom:22px}
+table{width:100%;border-collapse:collapse}
+td{padding:10px 12px;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right}
+tr.today{background:var(--lapis);color:var(--cream);font-weight:700}
+#visit .btn-line{color:var(--lapis)}
+
+footer{background:var(--lapis-deep);color:var(--cream);padding:36px 0;font-size:.9rem}
+footer p{opacity:.8}
+
+/* ---------- motion and interaction ---------- */
+[hidden]{display:none!important}
+.dish{display:block;width:100%;max-width:170px;margin:0 auto 14px;overflow:visible}
+.dish .plate-art{transform-origin:100px 108px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.fav:hover .plate-art,.card:hover .plate-art{transform:rotate(24deg) scale(1.05)}
+.fav{transition:transform .25s,box-shadow .25s}
+.fav:hover{transform:translateY(-8px);box-shadow:0 18px 34px rgba(20,39,92,.14)}
+.steam{fill:none;stroke:#b9a98c;stroke-width:3.5;stroke-linecap:round;opacity:0;animation:steam 3.4s ease-in-out infinite}
+@keyframes steam{0%{opacity:0;transform:translateY(14px)}45%{opacity:.75}100%{opacity:0;transform:translateY(-20px)}}
+.hero-dish{max-width:200px;margin-bottom:6px}
+.card{padding-top:44px}
+.card .rating .score{font-size:2.4rem}
+.card .rating .stars{margin-left:6px}
+
+.embers{position:absolute;inset:0;pointer-events:none}
+.embers i{position:absolute;bottom:-12px;width:7px;height:7px;background:var(--saffron);transform:rotate(45deg);opacity:0;animation:rise linear infinite}
+@keyframes rise{10%{opacity:.7}100%{transform:translateY(-560px) rotate(405deg);opacity:0}}
+
+.ribbon{overflow:hidden;background:var(--saffron);color:var(--lapis-deep);font:700 1.15rem var(--serif);white-space:nowrap;padding:12px 0}
+.ribbon div{display:inline-flex;animation:slide 30s linear infinite}
+.ribbon span{white-space:pre}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;translate:0 28px;transition:opacity .7s,translate .7s}
+.reveal.in{opacity:1;translate:none}
+
+input,select,textarea{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:11px 13px;width:100%;min-width:0}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+button{font:inherit;cursor:pointer;color:inherit}
+button.btn{background:transparent}
+button.btn-gold{background:var(--saffron);color:var(--lapis-deep)}
+
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.tools input{flex:1;min-width:230px;border-radius:999px;padding-inline:20px}
+.jump button{border:1px solid var(--line);background:var(--cream);border-radius:999px;padding:6px 14px;font-size:.88rem;transition:background .2s,color .2s}
+.jump button:hover{border-color:var(--saffron)}
+.jump button[aria-pressed="true"]{background:var(--lapis);border-color:var(--lapis);color:var(--cream)}
+.menu-cols.one{columns:1;max-width:660px}
+.group li{transition:background .3s,padding .2s}
+.group li:hover{padding-left:8px}
+.group li.picked{background:#fcecc4;padding-inline:10px;border-radius:8px;animation:pop .5s ease 3}
+@keyframes pop{50%{transform:scale(1.03)}}
+
+.quote{background:var(--paper);color:var(--ink);border-radius:20px;padding:30px;margin-top:10px;border-top:6px solid var(--saffron)}
+.quote h3{font-size:1.5rem;color:var(--lapis);margin-bottom:18px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fields label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:.92rem}
+.fields .wide{grid-column:1/-1}
+fieldset{border:0;min-width:0}
+legend{font-weight:600;font-size:.92rem;margin-bottom:8px}
+.fields label.chip{display:inline-block;margin:0 6px 8px 0;position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:500;transition:.2s}
+.chip input:checked+span{background:var(--lapis);border-color:var(--lapis);color:var(--cream)}
+.chip input:focus-visible+span{outline:3px solid var(--saffron);outline-offset:2px}
+.estimate{font:700 1.15rem var(--serif);color:var(--pom);margin:14px 0}
+.estimate:empty{margin:8px 0}
+.form-error{color:var(--pom);font-weight:700;margin-top:10px}
+#summary{white-space:pre-wrap;overflow-wrap:anywhere;font:.95rem/1.6 var(--sans);background:var(--cream);border:1px dashed var(--saffron);border-radius:12px;padding:18px;margin:16px 0}
+.quote .btn-line{color:var(--lapis)}
+.call-line{margin-top:18px}
+@media (max-width:560px){.fields{grid-template-columns:1fr}.quote{padding:20px}}
+
+.route{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;margin:30px 0 64px}
+.route label{display:block;font-weight:600;margin-bottom:6px}
+.inline{display:flex;gap:10px;flex-wrap:wrap}
+.inline input{flex:1;min-width:200px}
+.link-btn{background:none;border:0;color:var(--pom);font-weight:700;margin-top:12px;padding:4px 0}
+#route-msg{min-height:1.6em;margin:6px 0 14px}
+.map{min-height:420px;border:6px solid var(--saffron);border-radius:20px;overflow:hidden;background:var(--line)}
+.map iframe{width:100%;height:100%;min-height:408px;border:0;display:block}
+.visit h3{font-size:1.6rem;color:var(--lapis);margin-bottom:8px}
+.visit .actions{margin-top:18px}
+@media (max-width:820px){.route{grid-template-columns:1fr}}
+
+.dock{display:none}
+@media (max-width:640px){
+  .dock{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;inset:auto 0 0 0;z-index:20;background:var(--lapis-deep);border-top:3px solid var(--saffron);padding-bottom:env(safe-area-inset-bottom)}
+  .dock a{color:var(--cream);text-align:center;text-decoration:none;font-weight:700;font-size:.85rem;padding:14px 4px}
+  .dock a:first-child{background:var(--saffron);color:var(--lapis-deep)}
+  body{padding-bottom:56px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .embers{display:none}
+  .reveal{opacity:1;translate:none}
+  .steam{opacity:.5}
+}
+.preview{background:var(--saffron);color:var(--lapis-deep);text-align:center;font-weight:700;font-size:.8rem;line-height:1.3;padding:6px 12px}
+html{scroll-padding-top:100px}
+</style>
+</head>
+<body>
+
+<header>
+  <p class="preview">Design preview · Not the official website of Maschall's Kitchen</p>
+  <div class="wrap">
+    <a class="brand" href="#top">Maschall's <span>Kitchen</span></a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#catering">Catering</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-gold" href="https://toast.app/r/maschalls-kitchen-3733-southside-boulevard/order">Order online</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="embers" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Halal · Southside, Jacksonville</p>
+      <h1>Afghan food, <em>cooked like home.</em></h1>
+      <p class="lead">Slow-cooked rice with carrots and raisins, hand-filled dumplings, kabobs and fresh Afghan bread. Eat in, pick up, or let us cater your gathering.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://toast.app/r/maschalls-kitchen-3733-southside-boulevard/order">Order pickup</a>
+        <a class="btn btn-line" href="tel:+19044152084">Call (904) 415-2084</a>
+      </div>
+    </div>
+    <div class="card">
+      <svg class="dish hero-dish" data-dish="palow" viewBox="0 0 200 200" role="img" aria-label="Illustration of a steaming plate of qabili palow"></svg>
+      <p class="rating"><span class="score">4.9</span> <span class="stars" aria-hidden="true">★★★★★</span></p>
+      <p class="fine">244 Google reviews, December 2026</p>
+      <hr>
+      <p id="status">Tuesday to Sunday, 12 to 9 p.m.</p>
+      <p class="fine">3733 Southside Blvd, Unit 2</p>
+    </div>
+  </div>
+</div>
+
+<div class="ribbon" aria-hidden="true"><div>
+  <span>Qabili palow ✦ Mantu ✦ Aushak ✦ Chapli kabob ✦ Bolani ✦ Fresh Afghan bread ✦ Baklava ✦ Halal ✦ </span><span>Qabili palow ✦ Mantu ✦ Aushak ✦ Chapli kabob ✦ Bolani ✦ Fresh Afghan bread ✦ Baklava ✦ Halal ✦ </span>
+</div></div>
+
+<section aria-labelledby="fav-h">
+  <div class="wrap">
+    <p class="eyebrow">Start here</p>
+    <h2 id="fav-h">House favorites</h2>
+    <div class="favs">
+      <article class="fav"><svg class="dish" data-dish="palow" viewBox="0 0 200 200" aria-hidden="true"></svg><h3>Qabili palow</h3><p>Afghanistan's national dish: fragrant rice with slow-cooked beef, sweet carrots and raisins.</p><b>Bowl $14.99</b></article>
+      <article class="fav"><svg class="dish" data-dish="mantu" viewBox="0 0 200 200" aria-hidden="true"></svg><h3>Mantu</h3><p>Afghan-style dumplings filled with beef.</p><b>$17.95</b></article>
+      <article class="fav"><svg class="dish" data-dish="aushak" viewBox="0 0 200 200" aria-hidden="true"></svg><h3>Aushak</h3><p>Boiled vegetable dumplings layered with meat sauce and Afghan yogurt.</p><b>$14.95</b></article>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <p class="eyebrow">Eat</p>
+    <h2>The menu</h2>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Search the menu: lamb, mantu, rice…" aria-label="Search the menu">
+      <button id="surprise" class="btn btn-gold" type="button">Can't decide? Surprise me</button>
+    </div>
+    <div class="jump" role="group" aria-label="Menu categories">
+      <button type="button" data-cat="all" aria-pressed="true">Everything</button><button type="button" data-cat="m-rice" aria-pressed="false">Rice plates</button><button type="button" data-cat="m-start" aria-pressed="false">Dumplings &amp; starters</button><button type="button" data-cat="m-hand" aria-pressed="false">Sandwiches &amp; bowls</button><button type="button" data-cat="m-sides" aria-pressed="false">Sides &amp; salads</button><button type="button" data-cat="m-sweet" aria-pressed="false">Sweets &amp; jars</button><button type="button" data-cat="m-drink" aria-pressed="false">Drinks</button>
+    </div>
+    <p id="no-match" class="fine" role="status" hidden>Nothing matches that. Try another word.</p>
+    <div class="menu-cols">
+
+      <div class="group" id="m-rice"><h3>Rice plates &amp; mains</h3><ul>
+        <li><div class="row"><span>Lamb shank pulao</span><span>$31.95</span></div><small>Qabili pulao with a tender, herb-seasoned lamb shank. Generous portion.</small></li>
+        <li><div class="row"><span>Kabuli pulao</span><span>$21.99</span></div></li>
+        <li><div class="row"><span>Qabili palow bowl</span><span>$14.99</span></div><small>Slow-cooked beef, sweet carrots and raisins.</small></li>
+        <li><div class="row"><span>Kofta palow</span><span>$20.99</span></div><small>Four halal meatballs and bread.</small></li>
+        <li><div class="row"><span>Beef khorma palow</span><span>$19.95</span></div><small>Beef khorma with brown rice.</small></li>
+        <li><div class="row"><span>Beef khorma, 32 oz</span><span>$14.95</span></div><small>With chickpeas.</small></li>
+        <li><div class="row"><span>Chicken khorma</span><span>$14.95</span></div><small>With Afghan white rice and salad.</small></li>
+        <li><div class="row"><span>Chicken degee with rice</span><span>$19.95</span></div><small>Spicy roasted chicken.</small></li>
+        <li><div class="row"><span>Chapli kabob</span><span>$14.99</span></div><small>Four beef kabob patties with white rice and bread.</small></li>
+        <li><div class="row"><span>White rice with two sides</span><span>$15.99</span></div><small>Seasoned potatoes, chicken, meatballs or eggplant.</small></li>
+        <li><div class="row"><span>Brown rice plate</span><span>$14.99</span></div><small>Two sides, seasoned chicken and Afghan salad.</small></li>
+      </ul></div>
+
+      <div class="group" id="m-start"><h3>Dumplings &amp; starters</h3><ul>
+        <li><div class="row"><span>Mantu</span><span>$17.95</span></div><small>Beef dumplings.</small></li>
+        <li><div class="row"><span>Mantu starter</span><span>$12.95</span></div></li>
+        <li><div class="row"><span>Aushak</span><span>$14.95</span></div><small>Vegetable dumplings with meat sauce and Afghan yogurt.</small></li>
+        <li><div class="row"><span>Bolani</span><span>$3.95</span></div><small>Fried flatbread filled with cilantro, green onion and spinach.</small></li>
+        <li><div class="row"><span>Sambosa</span><span>$5.00</span></div></li>
+        <li><div class="row"><span>Aush soup, 32 oz</span><span>$10.95</span></div><small>Vegetable noodle soup.</small></li>
+        <li><div class="row"><span>Hummus platter</span><span>$12.95</span></div><small>Pita, Greek olives and spring mix.</small></li>
+        <li><div class="row"><span>Afghan bread</span><span>$3.95</span></div><small>Fresh, served with strawberry jam.</small></li>
+        <li><div class="row"><span>Spicy chutney fries</span><span>$5.99</span></div></li>
+      </ul></div>
+
+      <div class="group" id="m-hand"><h3>Sandwiches, wraps &amp; bowls</h3><ul>
+        <li><div class="row"><span>Gyro sandwich</span><span>$7.99</span></div><small>Lamb and beef, fresh vegetables, tzatziki.</small></li>
+        <li><div class="row"><span>Gyro combo</span><span>$12.99</span></div><small>Shaved beef or lamb.</small></li>
+        <li><div class="row"><span>Afghan burger</span><span>$7.99</span></div></li>
+        <li><div class="row"><span>Spicy chicken pita</span><span>$10.99</span></div><small>Roasted chicken, tzatziki on the side.</small></li>
+        <li><div class="row"><span>Spicy chicken pita combo</span><span>$14.99</span></div><small>With seasoned fries and a drink.</small></li>
+        <li><div class="row"><span>Chicken wrap</span><span>$7.99</span></div></li>
+        <li><div class="row"><span>Veggie pita wrap</span><span>$9.95</span></div><small>Seasoned potatoes, vegetables, tzatziki.</small></li>
+        <li><div class="row"><span>Chicken sandwich</span><span>$6.99</span></div></li>
+        <li><div class="row"><span>Chicken sandwich combo</span><span>$9.99</span></div><small>With fries and a drink.</small></li>
+        <li><div class="row"><span>Chicken bagel</span><span>$9.95</span></div><small>Crispy chicken patty, lettuce, tomato, pickle.</small></li>
+        <li><div class="row"><span>Chicken nuggets, 6 pieces</span><span>$7.95</span></div><small>Halal, with fries and a drink.</small></li>
+        <li><div class="row"><span>Gyro rice bowl</span><span>$12.99</span></div></li>
+        <li><div class="row"><span>Chicken rice bowl</span><span>$12.99</span></div></li>
+        <li><div class="row"><span>Seasoned potato bowl</span><span>$12.99</span></div></li>
+      </ul></div>
+
+      <div class="group" id="m-sides"><h3>Sides &amp; salads</h3><ul>
+        <li><div class="row"><span>Afghan salad</span><span>$9.95</span></div><small>Diced lettuce, tomato, cucumber, onion, cilantro, lemon sauce.</small></li>
+        <li><div class="row"><span>Small Afghan salad</span><span>$4.95</span></div></li>
+        <li><div class="row"><span>House salad</span><span>$6.99</span></div><small>Maschall's lemon dressing and ranch.</small></li>
+        <li><div class="row"><span>Afghan eggplant</span><span>$10.95</span></div></li>
+        <li><div class="row"><span>Kofta side</span><span>$14.95</span></div></li>
+        <li><div class="row"><span>Afghan yogurt (mast)</span><span>$6.95</span></div><small>Homemade.</small></li>
+        <li><div class="row"><span>White rice</span><span>$6.95</span></div></li>
+        <li><div class="row"><span>Brown rice</span><span>$9.95</span></div></li>
+        <li><div class="row"><span>Steamed vegetables</span><span>$6.95</span></div></li>
+        <li><div class="row"><span>Seasoned fries</span><span>$3.99</span></div></li>
+        <li><div class="row"><span>Extra meat</span><span>$7.95</span></div></li>
+      </ul></div>
+
+      <div class="group" id="m-sweet"><h3>Sweets &amp; jars</h3><ul>
+        <li><div class="row"><span>Baklava</span><span>$8.95</span></div></li>
+        <li><div class="row"><span>Triple chocolate</span><span>$8.95</span></div></li>
+        <li><div class="row"><span>Afghan apple jam, 8 oz</span><span>$5.95</span></div><small>Homemade.</small></li>
+        <li><div class="row"><span>Afghan turshi, 16 oz</span><span>$14.95</span></div><small>Pickled carrots, eggplant and peppers.</small></li>
+      </ul></div>
+
+      <div class="group" id="m-drink"><h3>Drinks</h3><ul>
+        <li><div class="row"><span>Dough</span><span>$4.95</span></div><small>Yogurt drink with cucumber and fresh mint.</small></li>
+        <li><div class="row"><span>Pomegranate soda</span><span>$3.95</span></div></li>
+        <li><div class="row"><span>Green or black tea</span><span>$2.00</span></div></li>
+        <li><div class="row"><span>Green tea, pot</span><span>$8.95</span></div></li>
+        <li><div class="row"><span>Fountain drinks and cans</span><span>$2–3</span></div></li>
+        <li><div class="row"><span>Jarritos or sparkling water</span><span>$3.00</span></div></li>
+      </ul></div>
+    </div>
+    <p class="fine">Prices are from our online ordering page, December 2026, and may change. Please tell us about any allergies before ordering.</p>
+  </div>
+</section>
+
+<section id="catering">
+  <div class="wrap">
+    <p class="eyebrow">Gather</p>
+    <h2>Catering &amp; sharing</h2>
+    <p>From dinner for two to a table full of family and coworkers.</p>
+    <div class="packs">
+      <div class="pack"><b>$50</b><h3>Dinner for two</h3><p>Qabili palow, white rice, two bolani, eggplant, dates and drink.</p></div>
+      <div class="pack"><b>$49.99</b><h3>Pulao platter for two</h3><p>Kabuli pulao with two sides and two salads.</p></div>
+      <div class="pack"><b>$21.50</b><h3>Buffet</h3><p>Two main rice dishes, four sides and Afghan salad.</p></div>
+      <div class="pack"><b>$35</b><h3>Party dinner, per person</h3><p>Appetizer, full dinner and dessert.</p></div>
+    </div>
+    <div class="quote">
+      <form id="cater-form">
+        <h3>Tell us about your event</h3>
+        <div class="fields">
+          <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required pattern="[0-9\(\)+. \-]{7,}" title="Enter a phone number, for example (904) 555-0123"></label>
+          <label class="wide">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Event date<input name="date" type="date" required></label>
+          <label>Start time<input name="time" type="time"></label>
+          <label>Type of event
+            <select name="type">
+              <option>Family gathering</option><option>Office lunch</option><option>Wedding or engagement</option><option>Birthday</option><option>Iftar or Eid</option><option>Community event</option><option>Something else</option>
+            </select>
+          </label>
+          <label>Number of guests<input name="guests" type="number" min="1" max="2000" inputmode="numeric" required></label>
+          <label class="wide">Package
+            <select name="package">
+              <option value="Not sure yet">Not sure yet, help me choose</option>
+              <option value="Party dinner">Party dinner, $35 per person</option>
+              <option value="Buffet">Buffet</option>
+              <option value="Custom menu">Custom menu</option>
+            </select>
+          </label>
+          <fieldset class="wide">
+            <legend>Dishes you'd love (tap any)</legend>
+            <label class="chip"><input type="checkbox" name="dish" value="Qabili palow"><span>Qabili palow</span></label>
+            <label class="chip"><input type="checkbox" name="dish" value="Mantu"><span>Mantu</span></label>
+            <label class="chip"><input type="checkbox" name="dish" value="Aushak"><span>Aushak</span></label>
+            <label class="chip"><input type="checkbox" name="dish" value="Chapli kabob"><span>Chapli kabob</span></label>
+            <label class="chip"><input type="checkbox" name="dish" value="Bolani"><span>Bolani</span></label>
+            <label class="chip"><input type="checkbox" name="dish" value="Afghan salad"><span>Afghan salad</span></label>
+            <label class="chip"><input type="checkbox" name="dish" value="Baklava"><span>Baklava</span></label>
+          </fieldset>
+          <label class="wide">What do you think you'll need?
+            <textarea name="notes" rows="4" required placeholder="For example: delivery or pickup, the address, vegetarian guests, allergies, plates and utensils"></textarea>
+          </label>
+        </div>
+        <p id="estimate" class="estimate" aria-live="polite"></p>
+        <button class="btn btn-gold" type="submit">Review my request</button>
+        <p id="cater-error" class="form-error" role="alert"></p>
+      </form>
+
+      <div id="cater-done" hidden tabindex="-1">
+        <h3 id="done-title">Your request is ready</h3>
+        <p id="done-text">It has not been sent yet. Text it to us, or copy it.</p>
+        <pre id="summary"></pre>
+        <div class="actions">
+          <a id="sms" class="btn btn-gold" href="sms:+19044152084">Send by text</a>
+          <button id="copy" class="btn btn-line" type="button">Copy details</button>
+          <button id="edit" class="btn btn-line" type="button">Edit</button>
+        </div>
+      </div>
+    </div>
+    <p class="call-line">Prefer to talk? <a href="tel:+19044152084">Call (904) 415-2084</a></p>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <p class="eyebrow">Come in</p>
+    <h2>Visit us</h2>
+    <div class="route">
+      <div class="route-panel">
+        <address>3733 Southside Blvd, Unit 2<br>Jacksonville, FL 32216</address>
+        <form id="route-form">
+          <label for="from">Where are you coming from?</label>
+          <div class="inline">
+            <input id="from" name="from" type="text" placeholder="Street address, hotel or ZIP code" autocomplete="street-address" required>
+            <button class="btn btn-gold" type="submit">Show route</button>
+          </div>
+        </form>
+        <button id="locate" class="link-btn" type="button">◎ Use my current location</button>
+        <p id="route-msg" class="fine" role="status"></p>
+        <div class="actions">
+          <a id="gmaps" class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=3733+Southside+Blvd+Unit+2,+Jacksonville,+FL+32216">Navigate in Google Maps</a>
+          <a id="amaps" class="btn btn-line" target="_blank" rel="noopener" href="https://maps.apple.com/?daddr=3733+Southside+Blvd+Unit+2,+Jacksonville,+FL+32216">Apple Maps</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe id="map" title="Map to Maschall's Kitchen" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Maschall's+Kitchen,+3733+Southside+Blvd,+Jacksonville,+FL+32216&amp;z=14&amp;output=embed"></iframe>
+      </div>
+    </div>
+
+    <div class="visit">
+      <div>
+        <h3>Opening hours</h3>
+        <p class="fine">Today is highlighted. Questions? Call us any time we're open.</p>
+        <div class="actions"><a class="btn btn-gold" href="tel:+19044152084">Call (904) 415-2084</a></div>
+      </div>
+      <table aria-label="Opening hours">
+        <tr data-day="Mon"><td>Monday</td><td>Closed</td></tr>
+        <tr data-day="Tue"><td>Tuesday</td><td>12 – 9 p.m.</td></tr>
+        <tr data-day="Wed"><td>Wednesday</td><td>12 – 9 p.m.</td></tr>
+        <tr data-day="Thu"><td>Thursday</td><td>12 – 9 p.m.</td></tr>
+        <tr data-day="Fri"><td>Friday</td><td>12 – 9 p.m.</td></tr>
+        <tr data-day="Sat"><td>Saturday</td><td>12 – 9 p.m.</td></tr>
+        <tr data-day="Sun"><td>Sunday</td><td>12 – 9 p.m.</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="dock">
+  <a href="https://toast.app/r/maschalls-kitchen-3733-southside-boulevard/order">Order</a>
+  <a href="tel:+19044152084">Call</a>
+  <a href="#visit">Directions</a>
+  <a href="#catering">Catering</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <strong>Maschall's Kitchen Halal Afghan Cuisine and Catering</strong>
+    <!-- DRAFT: remove once the owner approves -->
+    <p>Draft design, not yet approved by the restaurant.</p>
+  </div>
+</footer>
+
+<script>
+// To have catering requests arrive automatically, paste a form service address here
+// (for example one from Formspree) that is set up with the restaurant's own email.
+const CATERING_ENDPOINT = '';
+
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---- open or closed, in Jacksonville time ---- */
+function jaxNow(){
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
+    .formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day:p.weekday, hour:+p.hour, minutes:+p.hour*60 + +p.minute, iso:`${p.year}-${p.month}-${p.day}`};
+}
+function showStatus(){
+  const {day, hour, minutes} = jaxNow();
+  const open = day !== 'Mon' && hour >= 12 && hour < 21;
+  const left = 21*60 - minutes;
+  let text;
+  if (open) text = `Open now · closes in ${left >= 60 ? Math.floor(left/60)+'h ' : ''}${left%60}m`;
+  else if (day !== 'Mon' && hour < 12) text = 'Closed · opens today at noon';
+  else if (day === 'Mon' || day === 'Sun') text = 'Closed · opens Tuesday at noon';
+  else text = 'Closed · opens tomorrow at noon';
+  $('#status').textContent = text;
+  $('#status').className = open ? 'open' : 'closed';
+  $$('tr[data-day]').forEach(r => r.classList.toggle('today', r.dataset.day === day));
+}
+showStatus();
+setInterval(showStatus, 30000);
+
+/* ---- dish illustrations (drawn here, so no photos are borrowed) ---- */
+function drawDish(kind){
+  let seed = 7;
+  const rnd = () => (seed = (seed*16807) % 2147483647) / 2147483647;
+  const spot = r => { const a = rnd()*6.283, d = Math.sqrt(rnd())*r; return [100+Math.cos(a)*d, 108+Math.sin(a)*d]; };
+  const bit = (x,y,w,h,fill) => `<rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="${h/2}" fill="${fill}" transform="rotate(${rnd()*180} ${x} ${y})"/>`;
+  const scatter = (n,r,w,h,fill) => Array.from({length:n}, () => bit(...spot(r),w,h,fill)).join('');
+  let food = '';
+  if (kind === 'palow'){
+    food = '<circle cx="100" cy="108" r="58" fill="#c98a3a"/>' + scatter(260,55,7,2.4,'#e9bd6e') + scatter(70,50,7,2.4,'#f6dca4')
+      + scatter(34,40,19,3.6,'#e8701f') + scatter(26,42,6,5,'#4a1f2c') + scatter(12,38,8,4,'#9bb04a');
+  } else {
+    const spots = [[100,78],[128,95],[126,126],[100,140],[73,126],[72,95],[100,108]];
+    const dough = kind === 'mantu' ? '#f3dfb4' : '#cfdca0';
+    food = '<circle cx="100" cy="108" r="58" fill="#f7f1e2"/>'
+      + spots.map(([x,y]) => `<circle cx="${x}" cy="${y}" r="17" fill="${dough}" stroke="#b99a62" stroke-width="1.5"/><path d="M${x-11} ${y}q11-13 22 0M${x} ${y-9}v12" fill="none" stroke="#b99a62" stroke-width="1.5"/>`).join('')
+      + scatter(26,46,13,6,'#a4402a') + '<path d="M58 92q22 14 40 2t44 12M60 122q20-12 40 2t38-4" fill="none" stroke="#fffdf8" stroke-width="7" stroke-linecap="round"/>'
+      + scatter(34,48,5,2.4,'#4f7a38');
+  }
+  const steam = [74,100,126].map((x,i) => `<path class="steam" style="animation-delay:${i*.9}s" d="M${x} 52c-12-12 10-18 0-32"/>`).join('');
+  return `<g class="plate-art"><circle cx="100" cy="108" r="76" fill="#14275c"/><circle cx="100" cy="108" r="70" fill="none" stroke="#e8a220" stroke-width="3" stroke-dasharray="3 6"/><circle cx="100" cy="108" r="64" fill="#fffdf8"/>${food}</g>${steam}`;
+}
+$$('.dish').forEach(svg => svg.innerHTML = drawDish(svg.dataset.dish));
+
+/* ---- drifting sparks and scroll-in ---- */
+if (!calm){
+  $('.embers').innerHTML = Array.from({length:18}, () =>
+    `<i style="left:${Math.random()*100}%;animation-duration:${7+Math.random()*8}s;animation-delay:${-Math.random()*14}s"></i>`).join('');
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver(list => list.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in'); io.unobserve(e.target);
+      setTimeout(() => e.target.classList.remove('reveal','in'), 900);
+    }), {threshold:.08});
+    $$('.fav, .pack, .quote, .route, .visit').forEach(el => { el.classList.add('reveal'); io.observe(el); });
+  }
+}
+
+/* ---- menu search, categories and "surprise me" ---- */
+let category = 'all';
+function filterMenu(){
+  const q = $('#search').value.trim().toLowerCase();
+  let shown = 0;
+  $$('.group').forEach(g => {
+    let inGroup = 0;
+    $$('li', g).forEach(li => {
+      li.hidden = !li.textContent.toLowerCase().includes(q);
+      if (!li.hidden) inGroup++;
+    });
+    g.hidden = !inGroup || (category !== 'all' && g.id !== category);
+    if (!g.hidden) shown += inGroup;
+  });
+  $('.menu-cols').classList.toggle('one', category !== 'all');
+  $('#no-match').hidden = shown > 0;
+}
+function setCategory(c){
+  category = c;
+  $$('.jump button').forEach(b => b.setAttribute('aria-pressed', b.dataset.cat === c));
+  filterMenu();
+}
+$('#search').addEventListener('input', () => setCategory('all'));
+$$('.jump button').forEach(b => b.addEventListener('click', () => setCategory(b.dataset.cat)));
+$('#surprise').addEventListener('click', () => {
+  $('#search').value = '';
+  setCategory('all');
+  $$('li.picked').forEach(li => li.classList.remove('picked'));
+  const mains = $$('#m-rice li, #m-start li, #m-hand li');
+  const pick = mains[Math.floor(Math.random()*mains.length)];
+  pick.classList.add('picked');
+  pick.scrollIntoView({block:'center', behavior: calm ? 'auto' : 'smooth'});
+});
+
+/* ---- directions ---- */
+const DEST = '3733 Southside Blvd Unit 2, Jacksonville, FL 32216';
+function showRoute(from, label){
+  const o = encodeURIComponent(from), d = encodeURIComponent(DEST);
+  $('#map').src = `https://maps.google.com/maps?saddr=${o}&daddr=${d}&output=embed`;
+  $('#gmaps').href = `https://www.google.com/maps/dir/?api=1&origin=${o}&destination=${d}`;
+  $('#amaps').href = `https://maps.apple.com/?saddr=${o}&daddr=${d}`;
+  $('#route-msg').textContent = `Showing the route from ${label}.`;
+}
+$('#route-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const from = $('#from').value.trim();
+  if (from) showRoute(from, from);
+});
+$('#locate').addEventListener('click', () => {
+  const msg = $('#route-msg');
+  if (!navigator.geolocation){ msg.textContent = 'This browser cannot share a location. Type your address instead.'; return; }
+  msg.textContent = 'Finding you…';
+  navigator.geolocation.getCurrentPosition(
+    p => showRoute(`${p.coords.latitude},${p.coords.longitude}`, 'your location'),
+    () => { msg.textContent = "We couldn't get your location. Type your address instead."; },
+    {timeout:10000});
+});
+
+/* ---- catering request ---- */
+const form = $('#cater-form');
+form.elements.date.min = jaxNow().iso;
+
+function estimate(){
+  const guests = +form.elements.guests.value;
+  $('#estimate').textContent = (form.elements.package.value === 'Party dinner' && guests > 0)
+    ? `Estimate: ${guests} × $35 = $${(guests*35).toLocaleString('en-US')}, before tax and any fees` : '';
+}
+form.addEventListener('input', estimate);
+
+function requestText(data){
+  const dishes = data.getAll('dish').join(', ');
+  return [
+    "Catering request for Maschall's Kitchen",
+    `Name: ${data.get('name')}`,
+    `Phone: ${data.get('phone')}`,
+    `Email: ${data.get('email')}`,
+    `Date: ${data.get('date')}${data.get('time') ? ' at ' + data.get('time') : ''}`,
+    `Event: ${data.get('type')}, ${data.get('guests')} guests`,
+    `Package: ${data.get('package')}`,
+    dishes && `Dishes: ${dishes}`,
+    `Needs: ${data.get('notes')}`
+  ].filter(Boolean).join('\n');
+}
+function showDone(text, sent){
+  $('#summary').textContent = text;
+  $('#done-title').textContent = sent ? 'Request sent. Thank you!' : 'Your request is ready';
+  $('#done-text').textContent = sent ? 'We will contact you about your event.' : 'It has not been sent yet. Text it to us, or copy it.';
+  $('#sms').hidden = $('#copy').hidden = $('#edit').hidden = sent;
+  $('#sms').href = 'sms:+19044152084?&body=' + encodeURIComponent(text);
+  $('#copy').textContent = 'Copy details';
+  form.hidden = true;
+  $('#cater-done').hidden = false;
+  $('#cater-done').focus();
+}
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  $('#cater-error').textContent = '';
+  const data = new FormData(form), text = requestText(data);
+  if (!CATERING_ENDPOINT) return showDone(text, false);
+  const button = $('button[type="submit"]', form);
+  button.disabled = true;
+  try {
+    const res = await fetch(CATERING_ENDPOINT, {method:'POST', body:data, headers:{Accept:'application/json'}});
+    if (!res.ok) throw new Error(res.status);
+    showDone(text, true);
+  } catch {
+    showDone(text, false);
+  } finally { button.disabled = false; }
+});
+$('#copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('#summary').textContent); $('#copy').textContent = 'Copied ✓'; }
+  catch { getSelection().selectAllChildren($('#summary')); $('#copy').textContent = 'Selected, now copy it'; }
+});
+$('#edit').addEventListener('click', () => { $('#cater-done').hidden = true; form.hidden = false; });
+</script>
+</body>
+</html>
